@@ -38,3 +38,18 @@ def astar(graph, start, destination, heuristic):
                     priority_queue,
                     (f_cost, new_cost, neighbour)
                 )
+
+    if destination not in g_score:
+        return None, float("inf"), explored
+
+    # Reconstruct path
+    path = []
+    current = destination
+
+    while current is not None:
+        path.append(current)
+        current = parent[current]
+
+    path.reverse()
+
+    return path, g_score[destination], explored
