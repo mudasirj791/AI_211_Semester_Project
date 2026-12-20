@@ -1,0 +1,137 @@
+{
+  "locations": [
+    {
+      "id": "main_gate",
+      "name": "Main Gate",
+      "latitude": 34.0691,
+      "longitude": 72.6441,
+      "coordinate_status": "approximate",
+      "notes": "Nearby GIK map pin; no separate gate listing"
+    },
+    {
+      "id": "library",
+      "name": "Library",
+      "latitude": 34.07128,
+      "longitude": 72.64351,
+      "coordinate_status": "listed",
+      "notes": "Central Library"
+    },
+    {
+      "id": "academic_block",
+      "name": "Academic Block",
+      "latitude": 34.07037,
+      "longitude": 72.64307,
+      "coordinate_status": "best_guess",
+      "notes": "Listed as New Academic Block"
+    },
+    {
+      "id": "admin_block",
+      "name": "Administration Block",
+      "latitude": 34.06832,
+      "longitude": 72.64166,
+      "coordinate_status": "listed"
+    },
+    {
+      "id": "auditorium",
+      "name": "Auditorium",
+      "latitude": 34.0695,
+      "longitude": 72.6438,
+      "coordinate_status": "user_confirmed",
+      "notes": "Coordinates confirmed by user"
+    },
+    {
+      "id": "medical_center",
+      "name": "Medical Center",
+      "latitude": 34.0714,
+      "longitude": 72.64652,
+      "coordinate_status": "listed"
+    },
+    {
+      "id": "sports_complex",
+      "name": "Sports Complex",
+      "latitude": 34.06789,
+      "longitude": 72.6396,
+      "coordinate_status": "listed"
+    },
+    {
+      "id": "guest_house",
+      "name": "Guest House",
+      "latitude": 34.06871,
+      "longitude": 72.63919,
+      "coordinate_status": "mapped_by_user",
+      "notes": "Mapped to Parents' Lodge as confirmed by user"
+    },
+    {
+      "id": "faculty_club",
+      "name": "Faculty Club",
+      "latitude": 34.07234,
+      "longitude": 72.64237,
+      "coordinate_status": "listed"
+    },
+    {
+      "id": "campus_market",
+      "name": "Campus Market",
+      "latitude": 34.06884,
+      "longitude": 72.64647,
+      "coordinate_status": "approximate",
+      "notes": "Mapped to TUC Area as confirmed by user; spreadsheet identifies the nearest match as Tuck Mosque"
+    },
+    {
+      "id": "gikafe",
+      "name": "GIKafe",
+      "latitude": 34.06981,
+      "longitude": 72.64391,
+      "coordinate_status": "listed",
+      "notes": "Listed inside Agha Hassan Abedi Auditorium"
+    },
+    {
+      "id": "central_mess",
+      "name": "Central Mess",
+      "latitude": 34.06982,
+      "longitude": 72.6411,
+      "coordinate_status": "listed"
+    },
+    {
+      "id": "fcse",
+      "name": "FCSE",
+      "latitude": 34.06922,
+      "longitude": 72.64345,
+      "coordinate_status": "listed",
+      "notes": "Faculty of Computer Science and Electrical Engineering"
+    },
+    {
+      "id": "fme",
+      "name": "FME",
+      "latitude": 34.06937,
+      "longitude": 72.64496,
+      "coordinate_status": "listed",
+      "notes": "Faculty of Mechanical Engineering"
+    },
+    {
+      "id": "fbs",
+      "name": "FBS",
+      "latitude": 34.06958,
+      "longitude": 72.64212,
+      "coordinate_status": "listed",
+      "notes": "Faculty of Basic Sciences"
+    },
+    {
+      "id": "student_mosque",
+      "name": "Student Mosque",
+      "latitude": 34.06945,
+      "longitude": 72.64108,
+      "coordinate_status": "listed"
+    }
+  ],
+  "campus_reference": {
+    "latitude": 34.0687,
+    "longitude": 72.6449,
+    "coordinate_type": "campus_reference",
+    "source": "Official GIKI Solar PV Project Document"
+  },
+  "coordinate_source": {
+    "name": "Google Maps Places listings",
+    "retrieved": "December 2026",
+    "notes": "Crowd-sourced map pins; positional accuracy may vary by a few to tens of metres"
+  }
+}

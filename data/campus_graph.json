@@ -1,0 +1,143 @@
+
+{
+  "edges": [
+    {
+      "source": "Main Gate",
+      "destination": "Library",
+      "distance": 780,
+      "distance_status": "estimated"
+    },
+    {
+      "source": "Library",
+      "destination": "Academic Block",
+      "distance": 140,
+      "distance_status": "estimated"
+    },
+    {
+      "source": "Main Gate",
+      "destination": "Administration Block",
+      "distance": 1170,
+      "distance_status": "estimated"
+    },
+    {
+      "source": "Administration Block",
+      "destination": "Academic Block",
+      "distance": 340,
+      "distance_status": "estimated"
+    },
+    {
+      "source": "Academic Block",
+      "destination": "Auditorium",
+      "distance": 200,
+      "distance_status": "estimated"
+    },
+    {
+      "source": "Auditorium",
+      "destination": "Medical Center",
+      "distance": 180,
+      "distance_status": "estimated"
+    },
+    {
+      "source": "Medical Center",
+      "destination": "Sports Complex",
+      "distance": 970,
+      "distance_status": "estimated"
+    },
+    {
+      "source": "Sports Complex",
+      "destination": "Guest House",
+      "distance": 130,
+      "distance_status": "estimated"
+    },
+    {
+      "source": "Guest House",
+      "destination": "Faculty Club",
+      "distance": 650,
+      "distance_status": "estimated"
+    },
+    {
+      "source": "Faculty Club",
+      "destination": "Campus Market",
+      "distance": 710,
+      "distance_status": "estimated"
+    },
+    {
+      "source": "Campus Market",
+      "destination": "GIKafe",
+      "distance": 340,
+      "distance_status": "estimated"
+    },
+    {
+      "source": "GIKafe",
+      "destination": "Central Mess",
+      "distance": 340,
+      "distance_status": "estimated"
+    },
+    {
+      "source": "Library",
+      "destination": "Auditorium",
+      "distance": 220,
+      "distance_status": "estimated"
+    },
+    {
+      "source": "Administration Block",
+      "destination": "Faculty Club",
+      "distance": 590,
+      "distance_status": "estimated"
+    },
+    {
+      "source": "FCSE",
+      "destination": "GIKafe",
+      "distance": 100,
+      "distance_status": "estimated"
+    },
+    {
+      "source": "FCSE",
+      "destination": "FBS",
+      "distance": 170,
+      "distance_status": "estimated"
+    },
+    {
+      "source": "FME",
+      "destination": "GIKafe",
+      "distance": 140,
+      "distance_status": "estimated"
+    },
+    {
+      "source": "FME",
+      "destination": "Campus Market",
+      "distance": 200,
+      "distance_status": "estimated"
+    },
+    {
+      "source": "FBS",
+      "destination": "Central Mess",
+      "distance": 130,
+      "distance_status": "estimated"
+    },
+    {
+      "source": "Student Mosque",
+      "destination": "Central Mess",
+      "distance": 60,
+      "distance_status": "estimated"
+    },
+    {
+      "source": "Student Mosque",
+      "destination": "FBS",
+      "distance": 130,
+      "distance_status": "estimated"
+    },
+    {
+      "source": "Auditorium",
+      "destination": "FCSE",
+      "distance": 55,
+      "distance_status": "estimated"
+    },
+    {
+      "source": "Main Gate",
+      "destination": "Auditorium",
+      "distance": 150,
+      "distance_status": "estimated"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GIKI Navigator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Leaflet Map Library -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+</head>
+
+<body>
+
+    <header>
+        <h1>GIKI Navigator</h1>
+        <p>AI-Based Campus Navigation System</p>
+    </header>
+
+    <main>
+
+        <!-- Route Selection -->
+        <section class="controls">
+
+            <h2>Find Your Route</h2>
+
+            <label>Starting Location</label>
+            <select id="start">
+                <option value="Main Gate">Main Gate</option>
+                <option value="Library">Library</option>
+                <option value="Academic Block">Academic Block</option>
+                <option value="Administration Block">Administration Block</option>
+                <option value="Auditorium">Auditorium</option>
+                <option value="Medical Center">Medical Center</option>
+                <option value="Sports Complex">Sports Complex</option>
+                <option value="Guest House">Guest House</option>
+                <option value="Faculty Club">Faculty Club</option>
+                <option value="Campus Market">Campus Market</option>
+                <option value="GIKafe">GIKafe</option>
+                <option value="Central Mess">Central Mess</option>
+                <option value="FCSE">FCSE</option>
+                <option value="FME">FME</option>
+                <option value="FBS">FBS</option>
+                <option value="Student Mosque">Student Mosque</option>
+            </select>
+
+            <label>Destination</label>
+            <select id="destination">
+                <option value="Main Gate">Main Gate</option>
+                <option value="Library">Library</option>
+                <option value="Academic Block">Academic Block</option>
+                <option value="Administration Block">Administration Block</option>
+                <option value="Auditorium">Auditorium</option>
+                <option value="Medical Center">Medical Center</option>
+                <option value="Sports Complex">Sports Complex</option>
+                <option value="Guest House">Guest House</option>
+                <option value="Faculty Club">Faculty Club</option>
+                <option value="Campus Market">Campus Market</option>
+                <option value="GIKafe">GIKafe</option>
+                <option value="Central Mess">Central Mess</option>
+                <option value="FCSE">FCSE</option>
+                <option value="FME">FME</option>
+                <option value="FBS">FBS</option>
+                <option value="Student Mosque">Student Mosque</option>
+            </select>
+
+            <label>Search Algorithm</label>
+            <select id="algorithm">
+                <option value="BFS">BFS</option>
+                <option value="UCS">UCS</option>
+                <option value="GBFS">GBFS</option>
+                <option value="A*">A*</option>
+            </select>
+
+            <!-- Blocked Path Simulation -->
+            <label>Simulate Blocked Path (Optional)</label>
+            <select id="blockedEdge">
+                <option value="">No Blocked Path</option>
+                <option value="Main Gate|Library">Main Gate - Library</option>
+                <option value="Library|Academic Block">Library - Academic Block</option>
+                <option value="Main Gate|Administration Block">Main Gate - Administration Block</option>
+                <option value="Administration Block|Academic Block">Administration Block - Academic Block</option>
+                <option value="Academic Block|Auditorium">Academic Block - Auditorium</option>
+                <option value="Auditorium|Medical Center">Auditorium - Medical Center</option>
+                <option value="Medical Center|Sports Complex">Medical Center - Sports Complex</option>
+                <option value="Sports Complex|Guest House">Sports Complex - Guest House</option>
+                <option value="Guest House|Faculty Club">Guest House - Faculty Club</option>
+                <option value="Faculty Club|Campus Market">Faculty Club - Campus Market</option>
+                <option value="Campus Market|GIKafe">Campus Market - GIKafe</option>
+                <option value="GIKafe|Central Mess">GIKafe - Central Mess</option>
+                <option value="Library|Auditorium">Library - Auditorium</option>
+                <option value="Administration Block|Faculty Club">Administration Block - Faculty Club</option>
+                <option value="FCSE|GIKafe">FCSE - GIKafe</option>
+                <option value="FCSE|FBS">FCSE - FBS</option>
+                <option value="FME|GIKafe">FME - GIKafe</option>
+                <option value="FME|Campus Market">FME - Campus Market</option>
+                <option value="FBS|Central Mess">FBS - Central Mess</option>
+                <option value="Student Mosque|Central Mess">Student Mosque - Central Mess</option>
+                <option value="Student Mosque|FBS">Student Mosque - FBS</option>
+            </select>
+
+            <button onclick="findRoute()">Find Route</button>
+
+            <button onclick="compareAlgorithms()">
+                Compare All Algorithms
+            </button>
+
+        </section>
+
+        <!-- Route Information -->
+        <section class="results">
+
+            <h2>Route Information</h2>
+
+            <p id="path">Path: Not calculated</p>
+            <p id="distance">Distance: --</p>
+            <p id="explored">Explored Locations: --</p>
+            <p id="time">Execution Time: --</p>
+
+        </section>
+
+        <!-- Algorithm Comparison -->
+        <section class="comparison">
+
+            <h2>Algorithm Comparison</h2>
+
+            <div id="comparison-results">
+                <p>
+                    Select your starting location and destination,
+                    then click Compare All Algorithms.
+                </p>
+            </div>
+
+            <h2>Explored Nodes Comparison</h2>
+
+            <div class="chart-container">
+                <canvas id="exploredChart"></canvas>
+            </div>
+
+            <h2>Execution Time Comparison</h2>
+
+            <div class="chart-container">
+                <canvas id="timeChart"></canvas>
+            </div>
+
+        </section>
+
+        <!-- Campus Map -->
+        <section class="map-section">
+
+            <h2>Campus Map</h2>
+
+            <div id="map"></div>
+
+        </section>
+
+    </main>
+
+    <!-- Chart.js Library -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Leaflet JavaScript -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Project JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
